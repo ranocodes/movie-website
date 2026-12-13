@@ -7,7 +7,14 @@ function Home() {
         {id: 3, title: "Interstellar", release_date: "2014-11-07"},
     ];
 
+    const handleSearch = () => {};
+
     return (
+        <>
+        <form onSubmit={handleSearch} className="search-from">
+            <input type="text" placeholder="Search for a movie..." className="search-input"/>
+            <button type="submit" className="search-button">Search</button>
+        </form>
         <div className="home">
             <div className="movie-grid">
                 {movies.map((movie) => (
@@ -15,6 +22,7 @@ function Home() {
                 ))}
             </div>
         </div>
+        </>
     );
 }
 

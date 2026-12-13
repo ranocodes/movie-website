@@ -1,14 +1,15 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
+import MovieCard from './components/MovieCard'
 
 function App() {
+  const movieNumber = 2;
   return (
     <>
-    <Text text="Hello"/>
-    <Text text="world"/>
+    {movieNumber === 1 ? ( 
+      <MovieCard movie={{title: "The Matrix", release_date: "1999-03-31" }} /> 
+      ) : ( 
+      <MovieCard movie={{title: "Inception", release_date: "2010-07-16"}} /> 
+    )}
     </>
   )
 }

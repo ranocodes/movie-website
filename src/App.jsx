@@ -12,12 +12,4 @@ function App() {
     </>
   )
 }
-
-function Text({text}) {
-  return (
-    <div>
-      <p>{text}</p>
-    </div>
-  )
-}
 export default App

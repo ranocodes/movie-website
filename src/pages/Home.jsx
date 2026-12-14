@@ -17,22 +17,25 @@ function Home() {
 
   return (
     <>
-      <form onSubmit={handleSearch} className="search-from">
-        <input
-          type="text"
-          placeholder="Search for a movie..."
-          className="search-input"
-          value={searchQuery}
-          onChange={(e) => setSearchQuery(e.target.value)}
-        />
-        <button type="submit" className="search-button">
-          Search
-        </button>
-      </form>
       <div className="home">
+        <form onSubmit={handleSearch} className="search-from">
+          <input
+            type="text"
+            placeholder="Search for a movie..."
+            className="search-input"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+          />
+          <button type="submit" className="search-button">
+            Search
+          </button>
+        </form>
+
         <div className="movie-grid">
           {movies.map((movie) => (
-            <MovieCard key={movie.id} movie={movie} />
+            movie.title.toLowerCase().startsWith(searchQuery.toLowerCase()) && (
+              <MovieCard key={movie.id} movie={movie} />
+            )
           ))}
         </div>
       </div>

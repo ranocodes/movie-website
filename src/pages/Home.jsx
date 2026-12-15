@@ -1,5 +1,6 @@
 import MovieCard from "../components/MovieCard";
 import { useState } from "react";
+import "../css/Home.css";
 
 function Home() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -32,11 +33,14 @@ function Home() {
         </form>
 
         <div className="movie-grid">
-          {movies.map((movie) => (
-            movie.title.toLowerCase().startsWith(searchQuery.toLowerCase()) && (
-              <MovieCard key={movie.id} movie={movie} />
-            )
-          ))}
+          {movies.map(
+            (movie) =>
+              movie.title
+                .toLowerCase()
+                .startsWith(searchQuery.toLowerCase()) && (
+                <MovieCard key={movie.id} movie={movie} />
+              ),
+          )}
         </div>
       </div>
     </>

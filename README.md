@@ -1,16 +1,30 @@
-# React + Vite
+it's a react website that display list of popular movies with a search bar for you to search a movies and even favorites your favorite movies.It also has a dedicated page for you to see list movies you marked as your favorites
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## My motivation
 
-Currently, two official plugins are available:
+Recently since i start participating in this hackclub phantom i've been building project with html,css and javascript but i don't know how to use react, so i decided to learn react to level up my frontend development skills and i discovered along the way it will realy help if i learn react early before a Data Science and Machine Learning Students.I enjoyed every little moment of it despite the chalenges i faced trying to integrate the movie api and using new concept like contex,useState,useEffect and many more
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Installation Steps
 
-## React Compiler
+1. **Clone the repository**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+   ```bash
+   git clone <repository-url>
+   cd movie-website
+   ```
 
-## Expanding the Oxlint configuration
+2. **Install dependencies**
+   Choose the command matching your preferred package manager:
+   ```bash
+   npm install
+   ```
+3. **Start the development server**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+   ```bash
+
+   npm run dev
+
+   ```
+
+4. **Open in your browser**
+   Visit the local URL shown in your terminal (typically `http://localhost:5173`

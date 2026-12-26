@@ -14,3 +14,12 @@ export const getSearchMovies = async (query) => {
   const data = await response.json();
   return data.results;
 };
+
+export const getMovieDetails = async (id) => {
+  const response = await fetch(
+    `${BASE_URL}/movie/${id}?api_key=${API_KEY}&&append_to_response=videos`,
+  );
+  if (!response.ok) throw new Error("Could not Load this movie");
+
+  return await response.json();
+};

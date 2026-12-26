@@ -166,3 +166,8 @@
     flex-direction: column;
   }
 }
+
+
+.movie-overlay:has(.favorite-btn.active) {
+  opacity: 1;
+}

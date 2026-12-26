@@ -23,3 +23,21 @@ export const getMovieDetails = async (id) => {
 
   return await response.json();
 };
+
+export const getGenres = async () => {
+  const response = await fetch(
+    `${BASE_URL}/genre/movie/list?api_key=${API_KEY}`,
+  );
+  const data = await response.json();
+  return data.genres || [];
+};
+
+export const getDiscoverMovies = async (genre, sort) => {
+  const today = new Date().toISOString().split("T")[0];
+  let url = `${BASE_URL}/discover/movie?api_key=${API_KEY}&sort_by=${sort}&primary_release_date.lte=${today}`;
+
+  if (genre) url += "&vote_count.gte=200";
+  const response = await fetch(url);
+  const data = await response.json();
+  return data.results;
+};
